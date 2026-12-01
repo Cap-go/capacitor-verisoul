@@ -36,6 +36,28 @@ We build, improve and fix our plugins with heavy use of AI, so issues usually ge
 - **Touch signals**: `recordTouchEvent()` forwards touch events for behavioral analysis on Android. It is a no-op on iOS.
 - **Platforms**: iOS and Android. Uses the Verisoul iOS and Android SDKs. Not available on web.
 
+## Compatibility
+
+| Plugin version | Capacitor compatibility | Maintained |
+| -------------- | ----------------------- | ---------- |
+| v9.\*.\*       | v9.\*.\*                | ✅          |
+| v8.\*.\*       | v8.\*.\*                | On demand   |
+
+> **Note:** The major version of this plugin follows the major version of Capacitor. Use the version that matches your Capacitor installation (for example, plugin v9 for Capacitor 9).
+
+## Migrating from v8 to v9
+
+v9 of `@capgo/capacitor-verisoul` targets Capacitor 9. Update Capacitor and this plugin together, then sync the native projects:
+
+```bash
+npm install @capacitor/core@^9.0.0 @capacitor/cli@^9.0.0 @capacitor/ios@^9.0.0 @capacitor/android@^9.0.0 @capgo/capacitor-verisoul@^9.0.0
+npx cap sync
+```
+
+Capacitor 9 needs Node.js 24+, iOS 16+ (Xcode 27) and Android minSdk 26 / compileSdk 37. Follow the official [Capacitor 9 update guide](https://capacitorjs.com/docs/updating/9-0) for the app side changes.
+
+No plugin API was removed: the JavaScript API of v9 is the same as v8.
+
 ## Installation
 
 You can use our AI-Assisted Setup to install the plugin. Add the Capgo skills to your AI tool using the following command:
