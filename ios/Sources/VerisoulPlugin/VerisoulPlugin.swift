@@ -9,8 +9,11 @@ public class VerisoulPlugin: CAPPlugin, CAPBridgedPlugin {
         CAPPluginMethod(name: "configure", returnType: CAPPluginReturnPromise),
         CAPPluginMethod(name: "getSessionId", returnType: CAPPluginReturnPromise),
         CAPPluginMethod(name: "reinitialize", returnType: CAPPluginReturnPromise),
-        CAPPluginMethod(name: "recordTouchEvent", returnType: CAPPluginReturnPromise)
+        CAPPluginMethod(name: "recordTouchEvent", returnType: CAPPluginReturnPromise),
+        CAPPluginMethod(name: "getPluginVersion", returnType: CAPPluginReturnPromise)
     ]
+
+    private let pluginVersion: String = "9.0.0"
 
     private let implementation = VerisoulBridge()
 
@@ -50,6 +53,10 @@ public class VerisoulPlugin: CAPPlugin, CAPBridgedPlugin {
 
     @objc func recordTouchEvent(_ call: CAPPluginCall) {
         call.resolve()
+    }
+
+    @objc func getPluginVersion(_ call: CAPPluginCall) {
+        call.resolve(["version": self.pluginVersion])
     }
 
     private func errorCode(for error: Error) -> String {

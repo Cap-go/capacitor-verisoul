@@ -12,6 +12,8 @@ import android.view.MotionEvent
 @CapacitorPlugin(name = "Verisoul")
 class VerisoulPlugin : Plugin() {
 
+    private val pluginVersion = "9.0.0"
+
     private val implementation by lazy { VerisoulBridge(context) }
 
     @PluginMethod
@@ -83,6 +85,13 @@ class VerisoulPlugin : Plugin() {
         } catch (exception: Throwable) {
             rejectVerisoul(call, "Failed to record touch event", exception)
         }
+    }
+
+    @PluginMethod
+    fun getPluginVersion(call: PluginCall) {
+        val ret = JSObject()
+        ret.put("version", pluginVersion)
+        call.resolve(ret)
     }
 
     private fun parseAction(actionString: String?, actionInt: Int?): Int? {

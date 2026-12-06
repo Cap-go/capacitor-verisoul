@@ -131,6 +131,7 @@ await Verisoul.recordTouchEvent({
 * [`getSessionId()`](#getsessionid)
 * [`reinitialize()`](#reinitialize)
 * [`recordTouchEvent(...)`](#recordtouchevent)
+* [`getPluginVersion()`](#getpluginversion)
 * [Interfaces](#interfaces)
 * [Type Aliases](#type-aliases)
 
@@ -196,6 +197,21 @@ work because the iOS SDK does not expose a matching public API.
 | Param         | Type                                                                        |
 | ------------- | --------------------------------------------------------------------------- |
 | **`options`** | <code><a href="#recordtoucheventoptions">RecordTouchEventOptions</a></code> |
+
+--------------------
+
+
+### getPluginVersion()
+
+```typescript
+getPluginVersion() => Promise<{ version: string; }>
+```
+
+Get the native Capacitor plugin version.
+
+**Returns:** <code>Promise&lt;{ version: string; }&gt;</code>
+
+**Since:** 9.0.0
 
 --------------------
 

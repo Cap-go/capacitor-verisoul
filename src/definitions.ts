@@ -71,4 +71,12 @@ export interface VerisoulPlugin {
    * work because the iOS SDK does not expose a matching public API.
    */
   recordTouchEvent(options: RecordTouchEventOptions): Promise<void>;
+
+  /**
+   * Get the native Capacitor plugin version.
+   *
+   * @returns Promise that resolves with the plugin version
+   * @since 9.0.0
+   */
+  getPluginVersion(): Promise<{ version: string }>;
 }
