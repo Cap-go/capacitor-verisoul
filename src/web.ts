@@ -20,4 +20,8 @@ export class VerisoulWeb extends WebPlugin implements VerisoulPlugin {
     void _options;
     throw this.unimplemented('Verisoul native SDK is not available on web.');
   }
+
+  async getPluginVersion(): Promise<{ version: string }> {
+    return { version: 'web' };
+  }
 }
