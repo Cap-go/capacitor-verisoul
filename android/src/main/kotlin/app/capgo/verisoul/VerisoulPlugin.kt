@@ -12,7 +12,7 @@ import android.view.MotionEvent
 @CapacitorPlugin(name = "Verisoul")
 class VerisoulPlugin : Plugin() {
 
-    private val pluginVersion = "9.1.0"
+    private val pluginVersion = "9.1.1"
 
     private val implementation by lazy { VerisoulBridge(context) }
 
