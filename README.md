@@ -123,8 +123,6 @@ await Verisoul.recordTouchEvent({
 });
 ```
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -133,6 +131,8 @@ await Verisoul.recordTouchEvent({
 - [`@capgo/capacitor-app-attest`](https://github.com/Cap-go/capacitor-app-attest) ([docs](https://capgo.app/docs/plugins/app-attest/)) — Verisoul managed behavioral & device fraud-prevention sessions. Turnkey third-party fraud platform alternative to rolling your own backend verification with `capacitor-app-attest`.
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 
